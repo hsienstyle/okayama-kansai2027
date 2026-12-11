@@ -2,32 +2,208 @@
 <html lang="zh-Hant">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <meta name="theme-color" content="#EA580C" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#162a44" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="岡山關西旅" />
-  <title>2027 岡山・四國・關西親子之旅 (6/26-7/4)</title>
+  <title>岡山 → 大阪／9 天 8 夜 · 2027 岡山關西親子旅</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800;900&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet" />
   <link rel="manifest" href="manifest.json" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <div class="app-shell">
-    <!-- 頂部旅遊主視覺橫幅 -->
+    <!-- 頂部儀表板主視覺 Hero -->
     <header class="hero-header">
-      <div class="hero-top-row">
-        <span class="trip-badge">🍑 2027.06.26 – 07.04 (9天8夜)</span>
-        <span class="countdown-badge" id="countdownBadge">⏳ 載入中...</span>
+      <div class="hero-bg-pattern" aria-hidden="true">
+        <svg viewBox="0 0 720 320" preserveAspectRatio="xMidYMid slice" fill="none">
+          <defs>
+            <radialGradient id="heroGlowA" cx="85%" cy="18%" r="55%">
+              <stop offset="0%" stop-color="#3b6ea5" stop-opacity="0.38" />
+              <stop offset="100%" stop-color="#162a44" stop-opacity="0" />
+            </radialGradient>
+            <radialGradient id="heroGlowB" cx="12%" cy="90%" r="48%">
+              <stop offset="0%" stop-color="#c73e2e" stop-opacity="0.22" />
+              <stop offset="100%" stop-color="#162a44" stop-opacity="0" />
+            </radialGradient>
+          </defs>
+          <rect width="720" height="320" fill="url(#heroGlowA)" />
+          <rect width="720" height="320" fill="url(#heroGlowB)" />
+          <path d="M-20 250 C 120 190, 260 285, 420 220 C 560 165, 650 205, 740 165" stroke="rgba(255,255,255,0.12)" stroke-width="1.5" stroke-dasharray="6 6" />
+          <path d="M-20 290 C 150 245, 310 305, 490 250 C 600 215, 670 235, 740 210" stroke="rgba(255,255,255,0.08)" stroke-width="1.2" />
+          <circle cx="620" cy="64" r="56" stroke="rgba(255,255,255,0.09)" stroke-width="1.2" />
+          <circle cx="620" cy="64" r="92" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+          <circle cx="420" cy="220" r="3.5" fill="rgba(255,255,255,0.4)" />
+          <circle cx="565" cy="184" r="3" fill="rgba(255,255,255,0.32)" />
+          <circle cx="195" cy="240" r="2.5" fill="rgba(255,255,255,0.28)" />
+        </svg>
       </div>
-      <h1 class="hero-title">日本岡山進・關西出親子旅</h1>
-      <p class="hero-subtitle">
-        <span>👨‍👩‍👧‍👦 2大3小</span>
-        <span>•</span>
-        <span>✈️ IT214 進 / JX823 出</span>
-        <span>•</span>
-        <span>🎫 關西&廣島周遊券</span>
-      </p>
+
+      <div class="hero-content">
+        <span class="hero-kicker">2027 OKAYAMA → KANSAI FAMILY TRIP</span>
+        <h1 class="hero-title">岡山 → 大阪／9 天 8 夜</h1>
+        <p class="hero-subtitle">2027 日本岡山進・關西出親子鐵道與樂園之旅 · 2 大 3 小 · IT214 進・JX823 出</p>
+        <div class="hero-pills">
+          <span class="hero-pill hero-pill-white">
+            <span class="flat-icon fi-sm" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect x="3" y="4.5" width="18" height="16.5" rx="3" fill="#EEF1F4" stroke="#CBD5E1" stroke-width="1.2"/>
+                <path d="M3 7.5C3 5.8 4.3 4.5 6 4.5H18C19.7 4.5 21 5.8 21 7.5V10H3V7.5Z" fill="#162A44"/>
+                <rect x="7" y="2.5" width="2.4" height="4" rx="1.2" fill="#C73E2E"/>
+                <rect x="14.6" y="2.5" width="2.4" height="4" rx="1.2" fill="#C73E2E"/>
+                <rect x="6.5" y="12.5" width="3.2" height="2.6" rx="0.8" fill="#2563EB"/>
+                <rect x="10.4" y="12.5" width="3.2" height="2.6" rx="0.8" fill="#1A7A4C"/>
+                <rect x="14.3" y="12.5" width="3.2" height="2.6" rx="0.8" fill="#B7791F"/>
+              </svg>
+            </span>
+            <span>2027.06.26 – 07.04</span>
+          </span>
+          <span class="pill pill-red hero-pill-countdown" id="countdownBadge">
+            <span class="flat-icon fi-sm" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect x="5" y="2.5" width="14" height="2.6" rx="1.3" fill="#FFFFFF"/>
+                <rect x="5" y="18.9" width="14" height="2.6" rx="1.3" fill="#FFFFFF"/>
+                <path d="M7 5.1H17V7.4C17 9.4 15.6 11 13.7 12C15.6 13 17 14.6 17 16.6V18.9H7V16.6C7 14.6 8.4 13 10.3 12C8.4 11 7 9.4 7 7.4V5.1Z" fill="rgba(255,255,255,0.28)"/>
+                <path d="M8.5 7.4H15.5C15.2 9.1 13.8 10.4 12 11.1C10.2 10.4 8.8 9.1 8.5 7.4Z" fill="#FEF6E0"/>
+                <path d="M8.6 18.9H15.4V17.4C15.4 15.9 13.9 14.8 12 14.3C10.1 14.8 8.6 15.9 8.6 17.4V18.9Z" fill="#FDE68A"/>
+              </svg>
+            </span>
+            <span>計算倒數中...</span>
+          </span>
+          <span class="hero-pill hero-pill-white">
+            <span class="flat-icon fi-sm" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <rect x="4" y="4" width="16" height="17" rx="2.5" fill="#1E3A5C"/>
+                <rect x="6.5" y="2.5" width="11" height="3" rx="1.2" fill="#C73E2E"/>
+                <rect x="7" y="7.8" width="3" height="2.6" rx="0.6" fill="#FEF6E0"/>
+                <rect x="14" y="7.8" width="3" height="2.6" rx="0.6" fill="#FEF6E0"/>
+                <rect x="7" y="12" width="3" height="2.6" rx="0.6" fill="#BAE6FD"/>
+                <rect x="14" y="12" width="3" height="2.6" rx="0.6" fill="#BAE6FD"/>
+                <rect x="10.2" y="16" width="3.6" height="5" rx="0.8" fill="#1A7A4C"/>
+              </svg>
+            </span>
+            <span>岡山 4 晚 · 大阪 4 晚</span>
+          </span>
+        </div>
+      </div>
     </header>
+
+    <!-- 儀表板總覽：4 張統計卡 ＋ 深藍路線條卡片 -->
+    <section class="dashboard-overview" aria-label="旅程總覽統計與路線">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-label">距離出發</span>
+          <strong class="stat-value stat-value-red" id="statCountdownDays">-- 天</strong>
+          <span class="stat-sub" id="statCountdownSub">2027/06/26 11:30 起飛</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">旅程天數</span>
+          <strong class="stat-value">9 天 8 夜</strong>
+          <span class="stat-sub">6/26 (六) – 7/4 (日)</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">同行人數</span>
+          <strong class="stat-value">5 人</strong>
+          <span class="stat-sub">2 大 3 小親子旅</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">兩地飯店合計含稅</span>
+          <strong class="stat-value">¥131,391</strong>
+          <span class="stat-sub">岡山 ¥80,775＋大阪 ¥50,616</span>
+        </div>
+      </div>
+
+      <div class="route-card" aria-label="岡山至關西移動路線">
+        <div class="route-card-head">
+          <span class="route-card-title">全程路線節點</span>
+          <span class="route-card-meta">JR 關西&amp;廣島 5 日券（D2–D6）＋ ICOCA（D7–D9）</span>
+        </div>
+        <div class="route-track">
+          <div class="route-node">
+            <span class="route-dot" aria-hidden="true">
+              <span class="flat-icon fi-md">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12.2 6.8C12.6 3.9 15.2 2.4 17.8 3.1C17.2 5.6 14.9 7.2 12.2 6.8Z" fill="#10B981"/>
+                  <path d="M12 6.8C9.8 5.2 6.4 5.7 4.8 8.2C3.2 10.7 4 14.5 6.8 17.3C8.8 19.3 11 20.6 12 21.1C13 20.6 15.2 19.3 17.2 17.3C20 14.5 20.8 10.7 19.2 8.2C17.6 5.7 14.2 5.2 12 6.8Z" fill="#FB7185"/>
+                  <path d="M12 6.8C14.2 5.2 17.6 5.7 19.2 8.2C20.8 10.7 20 14.5 17.2 17.3C15.2 19.3 13 20.6 12 21.1V6.8Z" fill="#FB923C"/>
+                </svg>
+              </span>
+            </span>
+            <span class="route-name">岡山</span>
+            <span class="route-sub">D1 抵達・D5 岡山城</span>
+          </div>
+          <div class="route-node">
+            <span class="route-dot" aria-hidden="true">
+              <span class="flat-icon fi-md">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="17.5" cy="5.2" r="2" fill="#CBD5E1"/>
+                  <rect x="15.5" y="7" width="3" height="4.5" rx="0.8" fill="#F59E0B"/>
+                  <rect x="4" y="7.5" width="6.5" height="9" rx="1.4" fill="#EA580C"/>
+                  <rect x="5.4" y="9.2" width="3.7" height="3.2" rx="0.6" fill="#FEF3C7"/>
+                  <path d="M10.5 10.2H19C20.1 10.2 21 11.1 21 12.2V16.5H10.5V10.2Z" fill="#38BDF8"/>
+                  <circle cx="7.5" cy="18" r="2.2" fill="#10B981"/>
+                  <circle cx="13.2" cy="18.2" r="2" fill="#10B981"/>
+                  <circle cx="18.2" cy="18.2" r="2" fill="#10B981"/>
+                </svg>
+              </span>
+            </span>
+            <span class="route-name">倉敷／四國</span>
+            <span class="route-sub">D2 小火車・D3 美觀</span>
+          </div>
+          <div class="route-node">
+            <span class="route-dot" aria-hidden="true">
+              <span class="flat-icon fi-md">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M3 5.5C6.5 6.8 17.5 6.8 21 5.5L20.3 8.2H3.7L3 5.5Z" fill="#EF4444"/>
+                  <rect x="4.8" y="10.2" width="14.4" height="2.2" rx="0.8" fill="#EA580C"/>
+                  <rect x="6.5" y="8" width="2.4" height="11.5" rx="0.8" fill="#DC2626"/>
+                  <rect x="15.1" y="8" width="2.4" height="11.5" rx="0.8" fill="#DC2626"/>
+                  <path d="M3.2 19.6C5.5 18.5 7.5 18.5 9.8 19.6C12 20.6 14 20.6 16.2 19.6C18.2 18.6 19.6 18.7 21 19.5" stroke="#38BDF8" stroke-width="1.9" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </span>
+            <span class="route-name">廣島</span>
+            <span class="route-sub">D4 宮島・紙鶴塔</span>
+          </div>
+          <div class="route-node">
+            <span class="route-dot" aria-hidden="true">
+              <span class="flat-icon fi-md">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect x="3" y="9" width="6.5" height="12" rx="1.2" fill="#38BDF8"/>
+                  <rect x="9" y="4" width="6.5" height="17" rx="1.2" fill="#2563EB"/>
+                  <rect x="15" y="10.5" width="6" height="10.5" rx="1.2" fill="#F97316"/>
+                  <rect x="11" y="6.5" width="2.5" height="2" rx="0.4" fill="#FDE68A"/>
+                  <rect x="11" y="10" width="2.5" height="2" rx="0.4" fill="#FDE68A"/>
+                  <rect x="11" y="13.5" width="2.5" height="2" rx="0.4" fill="#FDE68A"/>
+                </svg>
+              </span>
+            </span>
+            <span class="route-name">大阪</span>
+            <span class="route-sub">D5–D9 惠美須 4 晚</span>
+          </div>
+          <div class="route-node">
+            <span class="route-dot" aria-hidden="true">
+              <span class="flat-icon fi-md">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M4 13.2C4 7.8 7.5 4 12 4C16.5 4 20 7.8 20 13.2H4Z" fill="#EF4444"/>
+                  <circle cx="8.6" cy="9.2" r="1.9" fill="#FFFFFF"/>
+                  <circle cx="15.2" cy="8.8" r="1.7" fill="#FFFFFF"/>
+                  <circle cx="12.2" cy="6.2" r="1.3" fill="#FFFFFF"/>
+                  <path d="M8.5 13.2H15.5V18.2C15.5 19.5 14.4 20.5 13.1 20.5H10.9C9.6 20.5 8.5 19.5 8.5 18.2V13.2Z" fill="#FEF3C7"/>
+                  <circle cx="10.7" cy="16.4" r="0.8" fill="#17202B"/>
+                  <circle cx="13.3" cy="16.4" r="0.8" fill="#17202B"/>
+                </svg>
+              </span>
+            </span>
+            <span class="route-name">京都／USJ／神戶</span>
+            <span class="route-sub">D6–D8 關西三城</span>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <!-- Day 1 ~ Day 9 橫向選擇器 (底下綠線代表使用 JR 周遊券日) -->
     <div class="day-selector-wrap" id="daySelectorWrap">
@@ -40,19 +216,54 @@
     <!-- 底部導航列 -->
     <nav class="bottom-nav">
       <button class="nav-tab active" data-tab="itinerary" onclick="switchTab('itinerary')">
-        <span class="nav-icon">🗓️</span>
+        <span class="nav-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <rect x="3" y="4.5" width="18" height="16.5" rx="3" fill="#EEF1F4" stroke="#CBD5E1" stroke-width="1.2"/>
+            <path d="M3 7.5C3 5.8 4.3 4.5 6 4.5H18C19.7 4.5 21 5.8 21 7.5V10H3V7.5Z" fill="#C73E2E"/>
+            <rect x="7" y="2.5" width="2.4" height="4.2" rx="1.2" fill="#162A44"/>
+            <rect x="14.6" y="2.5" width="2.4" height="4.2" rx="1.2" fill="#162A44"/>
+            <rect x="6.5" y="12.2" width="3.2" height="2.8" rx="0.8" fill="#2563EB"/>
+            <rect x="10.4" y="12.2" width="3.2" height="2.8" rx="0.8" fill="#1A7A4C"/>
+            <rect x="14.3" y="12.2" width="3.2" height="2.8" rx="0.8" fill="#B7791F"/>
+            <rect x="6.5" y="16" width="3.2" height="2.6" rx="0.8" fill="#93C5FD"/>
+            <rect x="10.4" y="16" width="3.2" height="2.6" rx="0.8" fill="#FDBA74"/>
+          </svg>
+        </span>
         <span>每日行程</span>
       </button>
       <button class="nav-tab" data-tab="pass" onclick="switchTab('pass')">
-        <span class="nav-icon">🎫</span>
+        <span class="nav-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M2.5 7.5C2.5 6.4 3.4 5.5 4.5 5.5H19.5C20.6 5.5 21.5 6.4 21.5 7.5V10C20.4 10 19.5 10.9 19.5 12C19.5 13.1 20.4 14 21.5 14V16.5C21.5 17.6 20.6 18.5 19.5 18.5H4.5C3.4 18.5 2.5 17.6 2.5 16.5V14C3.6 14 4.5 13.1 4.5 12C4.5 10.9 3.6 10 2.5 10V7.5Z" fill="#1A7A4C"/>
+            <path d="M15.5 5.5H19.5C20.6 5.5 21.5 6.4 21.5 7.5V10C20.4 10 19.5 10.9 19.5 12C19.5 13.1 20.4 14 21.5 14V16.5C21.5 17.6 20.6 18.5 19.5 18.5H15.5V5.5Z" fill="#14633D"/>
+            <rect x="6.5" y="9" width="6.8" height="2.2" rx="1.1" fill="#FEF6E0"/>
+            <rect x="6.5" y="13" width="4.8" height="2" rx="1" fill="#A7F3D0"/>
+            <path d="M15.5 7.5V16.5" stroke="#E6F4EC" stroke-width="1.4" stroke-dasharray="2 2"/>
+          </svg>
+        </span>
         <span>交通票券</span>
       </button>
       <button class="nav-tab" data-tab="flightHotel" onclick="switchTab('flightHotel')">
-        <span class="nav-icon">🏨</span>
+        <span class="nav-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <rect x="4" y="4.5" width="16" height="16.5" rx="2.5" fill="#1E3A5C"/>
+            <rect x="6.5" y="2.5" width="11" height="3" rx="1.2" fill="#C73E2E"/>
+            <rect x="7" y="8" width="3" height="2.6" rx="0.6" fill="#FEF6E0"/>
+            <rect x="14" y="8" width="3" height="2.6" rx="0.6" fill="#FEF6E0"/>
+            <rect x="7" y="12.2" width="3" height="2.6" rx="0.6" fill="#BAE6FD"/>
+            <rect x="14" y="12.2" width="3" height="2.6" rx="0.6" fill="#BAE6FD"/>
+            <rect x="10.2" y="16" width="3.6" height="5" rx="0.8" fill="#1A7A4C"/>
+          </svg>
+        </span>
         <span>航班住宿</span>
       </button>
       <button class="nav-tab" data-tab="checklist" onclick="switchTab('checklist')">
-        <span class="nav-icon">✅</span>
+        <span class="nav-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <rect x="3.5" y="3.5" width="17" height="17" rx="4.5" fill="#1A7A4C"/>
+            <path d="M8 12.2L10.8 15L16.5 9.2" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
         <span>行前清單</span>
       </button>
     </nav>
@@ -61,21 +272,30 @@
   <!-- 新增自訂行程 Modal -->
   <div class="modal-backdrop" id="addEventModal">
     <div class="modal-box">
-      <h3>📌 新增當日行程 / 餐廳</h3>
+      <h3 class="icon-heading">
+        <span class="flat-icon fi-md" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none">
+            <path d="M12 14.5L12 21.5" stroke="#66707D" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M7.5 4.5H16.5L15.3 9.5L17.8 12.5C18.2 13 17.8 13.8 17.1 13.8H6.9C6.2 13.8 5.8 13 6.2 12.5L8.7 9.5L7.5 4.5Z" fill="#C73E2E"/>
+            <rect x="6.5" y="3" width="11" height="2.4" rx="1.2" fill="#A93224"/>
+          </svg>
+        </span>
+        <span>新增當日行程 / 餐廳</span>
+      </h3>
       <div class="form-group">
-        <label>時間 / 時段</label>
+        <label for="evtTime">時間 / 時段</label>
         <input type="text" id="evtTime" placeholder="例如：12:30 或 晚餐" />
       </div>
       <div class="form-group">
-        <label>行程或餐廳名稱 *</label>
+        <label for="evtTitle">行程或餐廳名稱 *</label>
         <input type="text" id="evtTitle" placeholder="例如：味司野村 豬排丼" />
       </div>
       <div class="form-group">
-        <label>活動說明 / 備註</label>
+        <label for="evtDesc">活動說明 / 備註</label>
         <textarea id="evtDesc" rows="2" placeholder="例如：必點多蜜醬汁豬排丼＋兒童餐"></textarea>
       </div>
       <div class="form-group">
-        <label>Google 地圖搜尋關鍵字（選填）</label>
+        <label for="evtMap">Google 地圖搜尋關鍵字（選填）</label>
         <input type="text" id="evtMap" placeholder="留空則直接使用標題導航" />
       </div>
       <div class="modal-actions">
